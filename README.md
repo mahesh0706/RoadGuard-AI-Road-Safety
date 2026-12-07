@@ -1,16 +1,12 @@
-# React + Vite
+# RoadGuard — AI Road Defect & Pothole Detection System
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Full-stack road safety monitoring application built with **FastAPI**, **Ultralytics YOLO11n**, **OpenCV**, **FFmpeg**, and **React (Vite)** to analyze dashcam videos and track road surface hazards.
 
-Currently, two official plugins are available:
+## Features
+- **Dashcam Video Analysis:** Upload dashcam clips (`MP4`, `MOV`, `AVI`) and run frame-by-frame pothole and road-defect detection using **YOLO11n** (`yolo11n.pt`).
+- **Browser-Compatible Playback:** Transcodes processed videos with **FFmpeg** (`libx264`) and extracts metadata using **FFprobe**.
+- **Detection History & Dashboard:** Logs detection counts and analysis records in `detection_history.json` with summary cards, road condition map view, and detection history table.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Tech Stack
+- **Backend:** Python, FastAPI, Uvicorn, Ultralytics YOLO11n, OpenCV, FFmpeg / FFprobe
+- **Frontend:** React, Vite, HTML5, CSS3, JavaScript
