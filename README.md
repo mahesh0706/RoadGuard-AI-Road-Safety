@@ -1,8 +1,8 @@
-<img width="1920" height="1080" alt="Screenshot 2026-12-07 232753" src="https://github.com/user-attachments/assets/110b0dfc-fafc-4aca-9922-4a16711bacd2" />
 
 
-
-
+<img width="1920" height="956" alt="image" src="https://github.com/user-attachments/assets/b9a613d2-22e8-4aa0-b065-30cfa8fe8c78" />
+<img width="1920" height="958" alt="image" src="https://github.com/user-attachments/assets/d30c4693-41e3-4908-a6b7-26b38f656ac0" />
+<img width="1920" height="958" alt="image" src="https://github.com/user-attachments/assets/b31a26c9-cfb4-427d-a0e4-48919f02ba1a" />
 # RoadGuard — AI Road Defect & Pothole Detection System
 
 Full-stack road safety monitoring application built with **FastAPI**, **Ultralytics YOLO11n**, **OpenCV**, **FFmpeg**, and **React (Vite)** to analyze dashcam videos and track road surface hazards.
